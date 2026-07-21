@@ -1,0 +1,6 @@
+{
+  "name": "متجر التطبيقات - Quick AppStore",
+  "description": "متجر تطبيقات شخصي وسريع لإضافة وتنزيل تطبيقاتك (APK وروابط Web) على الهاتف بنقرة واحدة عبر رمز QR",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
